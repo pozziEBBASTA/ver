@@ -1,0 +1,32 @@
+[
+   {
+      "codice":"AR01",
+      "nome":"Astuccio",
+      "prezzo":4.50
+   },
+   {
+      "codice":"AR02",
+      "nome":"Penna",
+      "prezzo":0.75
+   },
+   {
+      "codice":"AR03",
+      "nome":"Matita",
+      "prezzo":0.50
+   },
+   {
+      "codice":"AR04",
+      "nome":"Quaderno A4",
+      "prezzo":2.00
+   },
+   {
+      "codice":"AR05",
+      "nome":"Quaderno A5",
+      "prezzo":1.50
+   },
+   {
+      "codice":"AR06",
+      "nome":"Gomma",
+      "prezzo":1.00
+   }
+]
